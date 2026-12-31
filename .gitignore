@@ -1,0 +1,14 @@
+# UE build/output (regenerated)
+Binaries/
+/Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.vscode/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
