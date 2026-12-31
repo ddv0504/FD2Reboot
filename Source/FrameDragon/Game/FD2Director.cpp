@@ -75,6 +75,7 @@ void AFD2Director::BeginPlay()
 {
 	Super::BeginPlay();
 	if (GEngine) GEngine->Exec(GetWorld(), TEXT("DisableAllScreenMessages"));
+	if (GEngine) GEngine->SetMaxFPS(120.f);   // without it ~1600 pictures a second keep the graphics card busy; here, because GameUserSettings overwrites t.MaxFPS of the ini
 	ShotDir = FPaths::ProjectSavedDir() / TEXT("FD2Shots");
 	FParse::Value(FCommandLine::Get(), TEXT("FD2Shots="), ShotDir);
 	Host = MakeUnique<FFD2Host>();
