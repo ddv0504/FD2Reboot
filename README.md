@@ -4,6 +4,14 @@
 
 A non-profit fan port of 炎龍騎士團 2 (Flame Dragon Knights 2) to Unreal Engine 5.8. Rules and story follow the original, the pictures are new.
 
+## 게임 화면 / Screenshots
+
+| | |
+|---|---|
+| ![타이틀 / Title](Screenshots/1_title.jpg) | ![맵 / Map](Screenshots/2_map.jpg) |
+| ![전투 / Battle](Screenshots/3_battle.jpg) | ![대화 / Dialogue](Screenshots/4_talk.jpg) |
+| ![마을 / Town](Screenshots/5_town.jpg) | ![적의 등장 / Enemies](Screenshots/6_enemy.jpg) |
+
 ## 상업적 이용 금지 / No commercial use
 
 이 저장소의 코드와 그림은 **어떤 형태로도 상업적으로 이용할 수 없습니다.** 판매, 유료 배포, 광고 수익, 상업용 제품이나 서비스에 넣는 것이 모두 금지됩니다. 비영리 이용의 조건은 [LICENSE.md](LICENSE.md)(PolyForm Noncommercial 1.0.0)에 있습니다.

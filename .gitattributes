@@ -8,3 +8,5 @@
 *.uasset filter=lfs diff=lfs merge=lfs -text
 *.umap filter=lfs diff=lfs merge=lfs -text
 *.xlsx filter=lfs diff=lfs merge=lfs -text
+# shown in the README on every visit: plain files, no LFS download quota
+Screenshots/*.jpg -filter -diff -merge -text
